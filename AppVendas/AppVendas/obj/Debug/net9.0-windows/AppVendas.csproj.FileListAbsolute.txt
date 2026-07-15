@@ -1,0 +1,9 @@
+C:\Users\1088706\Documents\GitHub\app_Academia\AppVendas\AppVendas\obj\Debug\net9.0-windows\AppVendas.tela_inicial.resources
+C:\Users\1088706\Documents\GitHub\app_Academia\AppVendas\AppVendas\obj\Debug\net9.0-windows\AppVendas.login.resources
+C:\Users\1088706\Documents\GitHub\app_Academia\AppVendas\AppVendas\obj\Debug\net9.0-windows\AppVendas.Properties.Resources.resources
+C:\Users\1088706\Documents\GitHub\app_Academia\AppVendas\AppVendas\obj\Debug\net9.0-windows\AppVendas.csproj.GenerateResource.cache
+C:\Users\1088706\Documents\GitHub\app_Academia\AppVendas\AppVendas\obj\Debug\net9.0-windows\AppVendas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1088706\Documents\GitHub\app_Academia\AppVendas\AppVendas\obj\Debug\net9.0-windows\AppVendas.AssemblyInfoInputs.cache
+C:\Users\1088706\Documents\GitHub\app_Academia\AppVendas\AppVendas\obj\Debug\net9.0-windows\AppVendas.AssemblyInfo.cs
+C:\Users\1088706\Documents\GitHub\app_Academia\AppVendas\AppVendas\obj\Debug\net9.0-windows\AppVendas.csproj.CoreCompileInputs.cache
+C:\Users\1088706\Documents\GitHub\app_Academia\AppVendas\AppVendas\obj\Debug\net9.0-windows\AppVendas.sourcelink.json

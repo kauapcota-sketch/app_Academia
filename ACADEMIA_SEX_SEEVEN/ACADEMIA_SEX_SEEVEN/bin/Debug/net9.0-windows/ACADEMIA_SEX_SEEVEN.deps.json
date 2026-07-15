@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ACADEMIA_SEX_SEEVEN/1.0.0": {
+        "runtime": {
+          "ACADEMIA_SEX_SEEVEN.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ACADEMIA_SEX_SEEVEN/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

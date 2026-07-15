@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1EA88A-68F9-4A71-9185-71247F7A83FD}|vendas\\vendas.csproj|C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\vendas\\fmrcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD1EA88A-68F9-4A71-9185-71247F7A83FD}|vendas\\vendas.csproj|solutionrelative:vendas\\fmrcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1EA88A-68F9-4A71-9185-71247F7A83FD}|vendas\\vendas.csproj|c:\\users\\1088706\\documents\\github\\app_academia\\vendas\\vendas\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD1EA88A-68F9-4A71-9185-71247F7A83FD}|vendas\\vendas.csproj|solutionrelative:vendas\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1EA88A-68F9-4A71-9185-71247F7A83FD}|vendas\\vendas.csproj|C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\vendas\\frmtelainicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD1EA88A-68F9-4A71-9185-71247F7A83FD}|vendas\\vendas.csproj|solutionrelative:vendas\\frmtelainicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1EA88A-68F9-4A71-9185-71247F7A83FD}|vendas\\vendas.csproj|c:\\users\\1088706\\documents\\github\\app_academia\\vendas\\vendas\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD1EA88A-68F9-4A71-9185-71247F7A83FD}|vendas\\vendas.csproj|solutionrelative:vendas\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmTelaInicial.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\vendas\\frmTelaInicial.cs",
+              "RelativeDocumentMoniker": "vendas\\frmTelaInicial.cs",
+              "ToolTip": "C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\vendas\\frmTelaInicial.cs [Projeto]",
+              "RelativeToolTip": "vendas\\frmTelaInicial.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T22:35:20.944Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmlogin.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\vendas\\frmlogin.Designer.cs",
+              "RelativeDocumentMoniker": "vendas\\frmlogin.Designer.cs",
+              "ToolTip": "C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\vendas\\frmlogin.Designer.cs",
+              "RelativeToolTip": "vendas\\frmlogin.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T22:28:41.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmlogin.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\vendas\\frmlogin.cs",
+              "RelativeDocumentMoniker": "vendas\\frmlogin.cs",
+              "ToolTip": "C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\vendas\\frmlogin.cs [Projeto]",
+              "RelativeToolTip": "vendas\\frmlogin.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T22:34:50.311Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fmrCadastro.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\vendas\\fmrCadastro.cs",
+              "RelativeDocumentMoniker": "vendas\\fmrCadastro.cs",
+              "ToolTip": "C:\\Users\\1088706\\Documents\\GitHub\\app_Academia\\vendas\\vendas\\fmrCadastro.cs [Projeto]",
+              "RelativeToolTip": "vendas\\fmrCadastro.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T22:54:03.533Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
